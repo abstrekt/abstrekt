@@ -2,8 +2,6 @@
 
 # Hi, I'm Samiran
 
-**If it's off by a pixel, I fix it. If it doesn't exist, I build it.**
-
 Most of my work is invisible. If you noticed it, I'm probably still fixing it.
 
 I've built my career at product companies, where you ship something and then have to live with it. That's the part I like: the second version, the strange bug report, the screen everyone got used to but nobody enjoys.
