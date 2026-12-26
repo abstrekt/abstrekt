@@ -6,17 +6,19 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-abstrekt.github.io-0d8bff?style=flat-square)](https://abstrekt.github.io/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-abstrekt-0d8bff?style=flat-square)](https://www.linkedin.com/in/abstrekt)
 
-I work at [Acceldata](https://www.acceldata.io) as a senior software engineer. I was a Google Summer of Code student in 2020 and came back as a mentor in 2021 and 2022.
-
-![10,000+ contributions, 8 years on GitHub](stats.png)
-
-<sub>The yearly totals on this profile added up, 2018 to December 2026.</sub>
-
-### Here are some of my personal projects
-
-- **[Brighter](https://github.com/abstrekt/Brighter)** takes a MacBook Pro XDR screen past 100% with the normal brightness keys.
-- **[Breath](https://github.com/abstrekt/Breath)** sits in the Mac menu bar, reminds you to breathe and paces each breath.
-- **[Liquid Motion](https://github.com/abstrekt/liquid-motion)** is a design system without borders, where controls move like liquid. [Try it](https://abstrekt.github.io/liquid-motion/)
-- **[Trace](https://github.com/abstrekt/Trace)** is a debugger for AI agents: see why an agent decided something, correct it, and replay from there. [Try it](https://trace-one-mauve.vercel.app)
+<table>
+  <tr>
+    <td><a href="https://www.acceldata.io"><img src="logos/acceldata.png" width="48" height="48" alt="Acceldata logo"></a></td>
+    <td><b>Acceldata</b><br>Senior Software Engineer, since 2026</td>
+  </tr>
+  <tr>
+    <td><a href="https://atlan.com"><img src="logos/atlan.png" width="48" height="48" alt="Atlan logo"></a></td>
+    <td><b>Ex-Atlan</b><br>Senior Frontend Engineer, 2021 to 2026</td>
+  </tr>
+  <tr>
+    <td><a href="https://summerofcode.withgoogle.com"><img src="logos/google-summer-of-code.svg" width="48" height="48" alt="Google Summer of Code logo"></a></td>
+    <td><b>Google Summer of Code</b><br>Student in 2020, mentor in 2021 and 2022</td>
+  </tr>
+</table>
 
 Feel free to [reach out](https://www.linkedin.com/in/abstrekt), or have a look at [my portfolio](https://abstrekt.github.io/).
